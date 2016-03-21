@@ -39,3 +39,5 @@ final
 
   蜂鳴器
 ## **Schematic or flow diagram of your system**
+
+期中先以能用三軸加速器操作自走車還有感測距離來知道障礙物的距離，期末便能做出地圖並自動駕駛，到達終點發出蜂鳴已示結束。
