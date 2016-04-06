@@ -38,3 +38,5 @@
   這次實驗會用到QEMU來模擬別的系統環境，用來執行程式並使用上面的debugger來為我們的程式進行debug。
 
 * Questions about the topic or our lab
+
+  相關資料不多可能還要多找找
