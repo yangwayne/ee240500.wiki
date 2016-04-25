@@ -16,5 +16,5 @@
   
   而車子移動的code我都放在function Car_move()裡面，用三軸加速器的值來使車子圖前進，利用不斷刷新畫面來使車子看起來好像前進一般，當轉彎的時候則使用y值調整，並轉換個畫面，每當y超過一定的值，車子便會轉30度，但接下來遇到的問題就是移動不夠靈敏跟delay的問題。 
 
-  delay 這個問題，在幾次嘗試和思索後，我了解是因為sample太大的關係，原kl25z_sensors.c將sample設為 =30，for完30個data buffer才做 fclose，而fclose() 後才表示寫入儲存完畢，.html 才收的到 data，如此就表示 .html 必須每接收完一個data 後轉換讀取檔案，必須等待kl25z_sensors.c 將30個矩陣做好處理寫入文件，才能再讀到新 data，如此就造成了至少 30 個傳送 buffer 時間的 delay，我僅需要一段最新時間的data讓我車子移動，因此我將sample改為 1，讓三軸加速器的變動能很快的反應在飛機的移動上。
+  delay 這個問題，後來發現是因為sample太大的關係，原kl25z_sensors.c將sample設為 =30，for完30個data buffer才做 fclose，而fclose() 後才表示寫入儲存完畢，.html 才收的到 data，如此就表示 .html 必須每接收完一個data 後轉換讀取檔案，必須等待kl25z_sensors.c 將30個矩陣做好處理寫入文件，才能再讀到新 data，如此就造成了至少 30 個傳送 buffer 時間的 delay，我僅需要一段最新時間的data讓我車子移動，因此我將sample改為 1，讓三軸加速器的變動能很快的反應在飛機的移動上。
   
