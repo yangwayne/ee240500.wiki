@@ -10,7 +10,7 @@
 
   單晶片，全稱單晶片微電腦（英語：single-chip microcomputer），又稱微控制器（microcontroller），是把中央處理器、記憶體、定時/計數器（timer/counter）、各種輸入輸出介面等都整合在一塊積體電路晶片上的微型電腦。
 
-  Propeller具有 8 個平行處理的多核心處理器。使用 Propeller C 撰寫其程式，同步多工控制 Propeller 上的 32 支I/O Pin。
+  Propeller有8個32-bit的多核心處理器。使用 Propeller C 撰寫其程式，同步多工控制Propeller上的32個I/O Pin。
 
 * Related parts of our lab
 
